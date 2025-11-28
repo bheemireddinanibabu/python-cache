@@ -58,7 +58,7 @@ PORT=8000
 
 1. **Start the application:**
 ```bash
-uvicorn app:app --reload --host 0.0.0.0 --port 8000
+uvicorn main:app --reload --host 0.0.0.0 --port 8000
 ```
 
 2. **API Endpoints:**
@@ -70,7 +70,7 @@ uvicorn app:app --reload --host 0.0.0.0 --port 8000
 
 ```
 python-cache/
-├── app.py              # FastAPI application
+├── main.py             # FastAPI application
 ├── cache.py            # Redis caching logic
 ├── db_init.py          # Database initialization
 ├── database.db         # SQLite database
@@ -99,7 +99,7 @@ python-cache/
 
 To run in development mode:
 ```bash
-uvicorn app:app --reload --host 0.0.0.0 --port 8000
+uvicorn main:app --reload --host 0.0.0.0 --port 8000
 ```
 
 **Interactive API Documentation:**
