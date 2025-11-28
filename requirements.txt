@@ -1,0 +1,5 @@
+fastapi==0.95.2
+uvicorn[standard]==0.22.0
+redis==5.0.1
+aiosqlite==0.18.0
+python-dotenv==1.0.0
